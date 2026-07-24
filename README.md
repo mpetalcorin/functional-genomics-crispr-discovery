@@ -194,5 +194,4 @@ Molecular biology, biochemistry, cancer research, functional genomics, and machi
 ## Licence
 
 MIT
-copyright remains with the author and reuse requires permission.
 
