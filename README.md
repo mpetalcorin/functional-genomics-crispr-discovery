@@ -51,7 +51,6 @@ The project also models PARP-inhibitor resistance through loss of TP53BP1, RIF1,
 |---|---|
 | `functional_genomics_crispr_discovery.ipynb` | Executed Jupyter notebook containing data simulation, statistical analysis, visualisation, interpretation, and exported results. |
 | `functional_genomics_crispr_workflow_diagram.png` | Graphical overview of the functional-genomics and translational-validation workflow. |
-| `functional_genomics_crispr_discovery_manuscript.docx` | Two-column manuscript with expanded scientific background, methods, results, discussion, figures, references, and supplementary material. |
 | `README.md` | Project documentation. |
 
 Running the notebook creates a `functional_genomics_outputs/` directory containing publication-quality figures, CSV tables, and a machine-readable analysis summary.
